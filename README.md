@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.png" width="120" alt="Koe Icon" />
+</p>
+
 # Koe (声)
 
 A personal Wispr Flow-style voice dictation & rewrite overlay for Android that works on top of Gboard (or any keyboard).
