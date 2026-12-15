@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Koe</string>
+    <string name="accessibility_service_label">Koe Dictation</string>
+    <string name="accessibility_service_description">Detects focused text fields, reads optional on-screen context for spelling and tone, supports Volume Down long-press dictation, and injects cleaned voice transcriptions into any app.</string>
+</resources>
